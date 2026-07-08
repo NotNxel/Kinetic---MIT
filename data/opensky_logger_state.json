@@ -9,9 +9,9 @@
   "start_ts": "2026-07-08T14:16:38.937163+00:00",
   "end_ts": "2026-09-06T14:16:38.937163+00:00",
   "poll_interval_seconds": 60,
-  "total_rows_written": 19324,
-  "total_polls": 133,
-  "last_poll_ts": "2026-07-08T19:21:30.012514+00:00",
+  "total_rows_written": 20067,
+  "total_polls": 138,
+  "last_poll_ts": "2026-07-08T19:26:30.253047+00:00",
   "compacted_dates": [],
   "schema_version": 2
 }
