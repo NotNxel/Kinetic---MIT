@@ -1,0 +1,15 @@
+{
+  "region_name": "New York",
+  "bbox": [
+    40.3,
+    -74.6,
+    41.2,
+    -73.3
+  ],
+  "start_ts": "2026-07-08T14:16:38.937163+00:00",
+  "end_ts": "2026-09-06T14:16:38.937163+00:00",
+  "poll_interval_seconds": 60,
+  "total_rows_written": 18439,
+  "total_polls": 127,
+  "last_poll_ts": "2026-07-08T19:04:41.026770+00:00"
+}
