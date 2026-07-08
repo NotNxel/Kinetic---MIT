@@ -1,0 +1,17 @@
+Resuming existing run from checkpoint (data/opensky_logger_state.json):
+  Region: New York  bbox=(40.3, -74.6, 41.2, -73.3)
+  Window: 2026-07-08T14:16:38.937163+00:00  ->  2026-09-06T14:16:38.937163+00:00
+  Progress so far: 129 polls, 18740 rows written
+
+No credentials found — continuing WITHOUT authentication.
+You'll be limited to OpenSky's anonymous rate limits, which is NOT recommended for a 30-60 day run. Set OPENSKY_CLIENT_ID and OPENSKY_CLIENT_SECRET env vars for best results.
+
+Collecting ADS-B data for 'New York' bbox=(40.3, -74.6, 41.2, -73.3)
+Polling every 60s until 2026-09-06T14:16:38.937163+00:00
+Writing raw Parquet to: data/raw/region=new_york/, clean to: data/clean/region=new_york/
+Safe to stop (Ctrl+C) and restart any time — progress is checkpointed.
+
+[2026-07-08 19:18:29 UTC] poll #130: 148 aircraft (remaining: 59d 18h)
+[2026-07-08 19:19:29 UTC] poll #131: 144 aircraft (remaining: 59d 18h)
+[2026-07-08 19:20:29 UTC] poll #132: 146 aircraft (remaining: 59d 18h)
+[2026-07-08 19:21:30 UTC] poll #133: 146 aircraft (remaining: 59d 18h)
